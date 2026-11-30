@@ -18,7 +18,7 @@ export async function GET(req: NextRequest) {
   const destino = urlConfigurada();
 
   // ?estado → la interfaz pregunta si el archivo está disponible (no revela la URL).
-  if (req.nextUrl.searchParams.has("estado")) {
+    if (req.nextUrl.searchParams.get("estado") === "1") {
     return NextResponse.json({ disponible: destino !== null }, { headers: { "Cache-Control": "no-store" } });
   }
 
