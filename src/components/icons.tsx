@@ -34,3 +34,6 @@ export const IconFlag = (p: SVGProps<SVGSVGElement>) => (
 export const IconX = (p: SVGProps<SVGSVGElement>) => (
   <svg {...base(p)}><path d="M18 6 6 18M6 6l12 12" /></svg>
 );
+export const IconBarChart = (p: SVGProps<SVGSVGElement>) => (
+  <svg {...base(p)}><path d="M4 20v-8m6 8V5m6 15v-5M2 20h20" /></svg>
+);
