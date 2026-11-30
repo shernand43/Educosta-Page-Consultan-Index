@@ -8,6 +8,7 @@ export const fmt = (n: number) => n.toLocaleString("es-CO");
 export function etiquetaAlcance(v: string | null): string {
   if (!v) return "—";
   const u = v.toUpperCase();
+  if (u === "INST") return "Institucional (INST)";
   if (u === "INT") return "Internacional (INT)";
   if (u === "NAC") return "Nacional (NAC)";
   return v;

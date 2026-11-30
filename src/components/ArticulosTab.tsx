@@ -214,15 +214,15 @@ export default function ArticulosTab({
             onChange={(v) => cambiar("revista", v)}
           />
           <Select etiqueta="Indexación" value={f.indexacion} onChange={(v) => cambiar("indexacion", v)}>
-            <option value="">Toda indexación</option>
+            <option value="">Todas las indexaciónes</option>
             {filtros?.indexaciones.map((r) => <option key={r} value={r}>{r}</option>)}
           </Select>
           <Select etiqueta="Alcance" value={f.alcance} onChange={(v) => cambiar("alcance", v)}>
-            <option value="">Todo alcance</option>
+            <option value=""> todas las coautorías</option>
             {filtros?.alcances.map((r) => <option key={r} value={r}>{etiquetaAlcance(r)}</option>)}
           </Select>
           <Select etiqueta="Cuartil" value={f.cuartil} onChange={(v) => cambiar("cuartil", v)}>
-            <option value="">Todo cuartil</option>
+            <option value="">Todos los cuartiles</option>
             {filtros?.cuartiles.map((r) => <option key={r} value={r}>{r}</option>)}
           </Select>
           <Select etiqueta="Ordenar por" value={f.orden} onChange={(v) => cambiar("orden", v)}>
@@ -243,7 +243,7 @@ export default function ArticulosTab({
                 <th className={th}>Revista</th>
                 <th className={th}>Autores</th>
                 <th className={th}>Indexación</th>
-                <th className={th}>Alcance</th>
+                <th className={th}>Coautoria</th>
                 <th className={`${th} text-right`}>Participaciones</th>
               </tr>
             </thead>

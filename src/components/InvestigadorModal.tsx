@@ -66,7 +66,7 @@ export default function InvestigadorModal({
             <li key={`${it.titulo}-${i}`} className="px-3 py-2.5 text-sm">
               <p className="font-semibold leading-snug text-ink">{it.titulo}</p>
               <p className="mt-0.5 text-xs text-neutral-500">
-                {[it.anio, it.revista, it.cargo].filter(Boolean).join(" · ") || "Sin datos adicionales"}
+                {[it.anio, it.revista].filter(Boolean).join(" · ") || "Sin datos adicionales"}
               </p>
             </li>
           ))}

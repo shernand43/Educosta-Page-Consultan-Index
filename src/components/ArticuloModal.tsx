@@ -41,24 +41,10 @@ export default function ArticuloModal({
         <Tarjeta etiqueta="Año">{a.anio ?? SIN}</Tarjeta>
         <Tarjeta etiqueta="Revista">{a.revista ?? SIN}</Tarjeta>
         <Tarjeta etiqueta="Indexación">{a.indexacion ?? SIN}</Tarjeta>
-        <Tarjeta etiqueta="Mayor cuartil">{a.mayorCuartil ?? SIN}</Tarjeta>
-        <Tarjeta etiqueta="Alcance">{etiquetaAlcance(a.alcance)}</Tarjeta>
+        <Tarjeta etiqueta="cuartil">{a.mayorCuartil ?? SIN}</Tarjeta>
+        <Tarjeta etiqueta="Coautoria">{etiquetaAlcance(a.alcance)}</Tarjeta>
         <Tarjeta etiqueta="Idioma">{a.idioma ?? SIN}</Tarjeta>
         <Tarjeta etiqueta="ISSN">{a.issn ?? SIN}</Tarjeta>
-        <Tarjeta etiqueta="DOI">
-          {a.doi ? (
-            <a
-              className="text-brand underline"
-              href={a.doi.startsWith("http") ? a.doi : `https://doi.org/${a.doi}`}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              {a.doi}
-            </a>
-          ) : (
-            SIN
-          )}
-        </Tarjeta>
       </dl>
 
       <h3 className="mb-1.5 mt-5 text-sm font-semibold text-ink">Autores registrados</h3>
@@ -69,7 +55,7 @@ export default function ArticuloModal({
             <li key={`${v.nombre}-${i}`} className="px-3 py-2 text-sm">
               <p className="font-semibold text-ink">{v.nombre}</p>
               <p className="text-xs text-neutral-500">
-                {[v.cargo, v.departamento, v.esEstudiante ? "Estudiante" : null].filter(Boolean).join(" · ") ||
+                {[v.departamento, v.esEstudiante ? "Estudiante" : null].filter(Boolean).join(" · ") ||
                   "Sin datos de cargo o departamento"}
               </p>
             </li>
